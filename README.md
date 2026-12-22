@@ -14,3 +14,13 @@ This repository hosts update metadata for the BHAU AI desktop application.
 - Keep the stable Inno Setup AppId unchanged so upgrades install over the existing application.
 
 No public installer release has been published yet.
+
+
+## Project maintenance snapshot — 22 Dec 2026
+
+The verified dashboard build procedure and PowerShell helper are now recorded here:
+
+- [Dashboard update notes and commands](docs/2026-12-22-dashboard-update.md)
+- [Local backup and rebuild script](scripts/rebuild-bhau-ai.ps1)
+
+The PowerShell helper operates on the local project folder and keeps the previous packaged application as a dated backup. It copies any existing credentials locally only; it does not upload them.
