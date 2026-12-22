@@ -1,0 +1,9 @@
+{
+  "product": "BHAU AI",
+  "channel": "stable",
+  "version": "1.0.0",
+  "minimum_supported_version": "1.0.0",
+  "installer_url": "",
+  "sha256": "",
+  "release_notes": "Initial updater manifest. No update is published yet."
+}
